@@ -1,0 +1,5 @@
+{
+  "DD_CLIENT_TOKEN": "<datadog-client-token>",
+  "DD_APPLICATION_ID": "<datadog-rum-application-id>",
+  "DD_ENV": "demo"
+}
